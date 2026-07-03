@@ -25,3 +25,8 @@ console.log ("rodya is", rodya);
    just empty */
 
    console.log ("rodya is", rodya);   
+
+   console.log(`raskolnikov likes ${rodya} except sonya and is confused about ${cattofailure} and ${cattosuccess}`);
+   
+   /* this is a template literal that you can use to format output but KEY is using
+    backticks otherwise ts might just backfire */ 
