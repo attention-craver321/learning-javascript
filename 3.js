@@ -55,5 +55,7 @@ console.log ("rodya is", rodya);
        const q = 3, i = 3;
 
        // same line declaration 
+       // javascript is single threaded, jit compiled and garbage collected
+       // strings can also use single quotes
 
 
