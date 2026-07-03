@@ -30,3 +30,26 @@ console.log ("rodya is", rodya);
    
    /* this is a template literal that you can use to format output but KEY is using
     backticks otherwise ts might just backfire */ 
+
+    summary = `${cattofailure} is true`;
+    console.log(summary);
+
+    /* another way of using template literals */
+
+    let op = "20";
+    let po = 49;
+
+    console.log(op + po);
+
+    console.log(2 * op);
+
+    /* as you an observe in the above results that javascript are kinda weird.
+       so javascript is dynamically typed unlike c or c++ (where we determine
+       the variable type while declaring), so it determines the variable type
+       at runtime. now, javascript is also weakly typed which means that when
+       different types of variables interact like above, it behaves oddly. 
+       it might convert one variable type to another as it deems fit. 
+
+       so, javascript is both dynamically and weakly typed. */
+
+
