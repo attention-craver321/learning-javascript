@@ -52,4 +52,8 @@ console.log ("rodya is", rodya);
 
        so, javascript is both dynamically and weakly typed. */
 
+       const q = 3, i = 3;
+
+       // same line declaration 
+
 
