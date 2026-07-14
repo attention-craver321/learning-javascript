@@ -11,7 +11,7 @@ cattosuccess -= 2;                // decrements by given number
 let rodya;                        // undefined 
 console.log ("rodya is", rodya);   
 
-/* undeclared variable would be one who isn't stated at all and unfortunately, 
+/* undeclared variable would be one which isn't stated at all and unfortunately, 
    error shown will be "not defined" 
    instead of smth like not declared */
 
