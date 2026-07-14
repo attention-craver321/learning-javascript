@@ -24,3 +24,13 @@ console.log(person);
    else {
     console.log("duh...")
    }
+
+/* nullish coalescing -
+   
+   if a value is null, then an alternative result is displayed. if not, then its orignal value is displayed. */
+
+let lane = null;
+console.log(lane ?? "lame");
+
+let catto = "meow";
+console.log(catto ?? "purr");
